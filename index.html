@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JMH Printing — Tarpaulin, Panaflex, Stickers &amp; More in Lucena City</title>
+  <meta name="description" content="JMH Printing: tarpaulin, panaflex, stickers, T-shirt printing, souvenirs, calling cards and layout design. Request a quote today.">
+  <meta name="theme-color" content="#012ea1">
+  <link rel="icon" href="images/logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav-wrap" id="top">
+    <nav class="nav" aria-label="Main">
+      <a class="nav__logo" href="#home" aria-label="JMH Printing — home"><img src="images/logo.webp" alt="JMH Tarpaulin" width="54" height="40"></a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home" class="is-active">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <h1 class="hero__title">
+            <span class="line"><span>Your Ideas.</span></span>
+            <span class="line accent"><span>Our Prints.</span></span>
+            <span class="line"><span>Your Brand.</span></span>
+          </h1>
+          <p class="hero__lead">Tarpaulin, panaflex, stickers, shirts and more. Printed in sharp color, designed by our layout team, delivered on time.</p>
+          <div class="hero__cta">
+            <a class="btn btn--green" href="#about">Why Choose Us?</a>
+            <a class="btn btn--ghost" href="#contact" data-quote>Request a quote</a>
+          </div>
+        </div>
+        <div class="hero__art" id="heroArt">
+          <img src="images/hero-printer.webp" alt="Large-format printer printing a colorful paint-splash banner" width="1100" height="713" fetchpriority="high">
+        </div>
+      </div>
+      <a class="scroll-hint" href="#services" aria-label="Scroll to services"><span></span></a>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title reveal">Our services</h2>
+        <p class="section-sub reveal">Tap a product to see it up close, or open its page for sizes and options.</p>
+        <div class="grid-services" id="serviceGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal">Recent projects</h2>
+        <p class="section-sub reveal">Real experiences from our valued customers.</p>
+
+        <div class="chips reveal" role="group" aria-label="Filter projects" id="projectFilters">
+          <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="Sintra Board" aria-pressed="false">Sintra Board</button>
+          <button class="chip" data-filter="Souvenir" aria-pressed="false">Souvenir</button>
+          <button class="chip" data-filter="T-shirt Printing" aria-pressed="false">T-shirt</button>
+          <button class="chip" data-filter="Sticker" aria-pressed="false">Sticker</button>
+          <button class="chip" data-filter="Tarpaulin" aria-pressed="false">Tarpaulin</button>
+        </div>
+
+        <div class="grid-projects" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <div class="about__text">
+          <h2 class="about__title reveal">About Us!</h2>
+          <p class="reveal">JMH Printing is a printing shop dedicated to providing a variety of printing services for individuals, businesses, organizations, and other customers. We offer different printing solutions, including tarpaulin printing, panaflex, sticker printing, and other customized printing materials. With a focus on quality, creativity, and customer satisfaction, JMH Printing strives to provide dependable printing services that make every print meaningful and every design stand out.</p>
+        </div>
+        <ol class="timeline" id="timeline">
+          <li class="reveal"><h3>2015</h3><p>JMH Printing began its journey, starting with basic printing services and building its foundation in the printing industry.</p></li>
+          <li class="reveal"><h3>2018</h3><p>Expanded its services to include panaflex, T-shirt printing, souvenirs, and sticker printing to cater to more customer needs.</p></li>
+          <li class="reveal"><h3>2020</h3><p>Further expanded its services by offering calling cards, motorcycle decals, and invitation printing.</p></li>
+          <li class="reveal"><h3>2026</h3><p>JMH Printing continues to grow and provide a wider range of printing solutions, including tarpaulins, panaflex, stickers, customized prints, and more, while remaining committed to quality and customer satisfaction.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FEEDBACK ============ -->
+    <section class="feedback" id="feedback">
+      <div class="container"><h2 class="section-title section-title--sm reveal">Customers feedback</h2></div>
+      <div class="marquee" id="marquee" tabindex="0" aria-label="Customer reviews (hover or focus to pause)">
+        <div class="marquee__track" id="marqueeTrack"></div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <h2 class="section-title section-title--sm reveal">Common asked questions</h2>
+        <p class="section-sub section-sub--dark reveal">Quick answers before you order.</p>
+        <div class="faq__list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="contact__title reveal">Contact us</h2>
+        <p class="contact__sub reveal">Tell us what you need and we’ll reply with a quote</p>
+
+        <div class="contact__grid">
+          <aside class="card info reveal">
+            <dl>
+              <div><dt>Address</dt><dd>77 Hermana Fausta St, Baranggay 11, Lucena City, Quezon</dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+639102514690">09102514690</a></dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:joberthao13@gmail.com">joberthao13@gmail.com</a></dd></div>
+              <div><dt>Hours <span class="open-badge" id="openBadge" hidden></span></dt><dd>Mon to Sat, 8 AM to 6 PM</dd></div>
+            </dl>
+            <h3 class="info__map-title">Find us here</h3>
+            <a class="map" href="https://www.google.com/maps/search/?api=1&query=JMH+Printing+77+Hermana+Fausta+St+Lucena+City+Quezon" target="_blank" rel="noopener" aria-label="Open JMH Printing in Google Maps">
+              <img src="images/map.webp" alt="Map showing JMH Printing on Hermana Fausta Street, Lucena City" loading="lazy" width="840" height="420">
+              <span class="map__label">Open in Google Maps ↗</span>
+            </a>
+          </aside>
+
+          <form class="card form reveal" id="quoteForm" novalidate>
+            <div class="row">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+                <small class="err" id="err-name"></small>
+              </div>
+              <div class="field">
+                <label for="phone">Mobile number</label>
+                <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09XX XXX XXXX" required>
+                <small class="err" id="err-phone"></small>
+              </div>
+            </div>
+            <div class="field">
+              <label for="service">Service</label>
+              <select id="service" name="service" required>
+                <option value="">Choose a service…</option>
+              </select>
+              <small class="err" id="err-service"></small>
+            </div>
+            <div class="field">
+              <label for="details">Details and size</label>
+              <textarea id="details" name="details" rows="6" required placeholder="e.g. 3ft × 6ft tarpaulin, 2 pieces, needed by Friday"></textarea>
+              <small class="err" id="err-details"></small>
+            </div>
+            <button class="btn btn--orange btn--block" type="submit" id="sendBtn"><span>Send request</span></button>
+            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© 2026 JMH Printing. All rights reserved.</p></footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <!-- Service dialog -->
+  <dialog class="modal" id="serviceModal" aria-labelledby="svcTitle">
+    <button class="modal__close" data-close aria-label="Close">×</button>
+    <div class="modal__media"><img id="svcImg" alt="" width="520" height="320"></div>
+    <div class="modal__body">
+      <h3 id="svcTitle"></h3>
+      <p id="svcDesc"></p>
+      <h4>Send us</h4>
+      <ul id="svcList"></ul>
+      <div class="modal__actions">
+        <button class="btn btn--green" id="svcQuote">Request a quote</button>
+        <button class="btn btn--ghost btn--ghost-dark" data-close>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Project lightbox -->
+  <dialog class="modal modal--light" id="lightbox" aria-labelledby="lbTitle">
+    <button class="modal__close" data-close aria-label="Close">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous project">‹</button>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next project">›</button>
+    <figure>
+      <img id="lbImg" alt="">
+      <figcaption><strong id="lbTitle"></strong><span id="lbDesc"></span></figcaption>
+    </figure>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
